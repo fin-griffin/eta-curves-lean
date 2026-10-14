@@ -61,3 +61,6 @@ lake-packages/
 # Paper
 paper/**
 !paper/.gitkeep
+
+# Claude
+CLAUDE.md
