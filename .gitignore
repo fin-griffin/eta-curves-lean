@@ -1,0 +1,64 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+
+# uv specific
+.uv/
+
+# Jupyter and IPython
+.ipynb_checkpoints/
+.profile/
+*.ipynb_convert/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and coverage
+*.log
+*.out
+*.err
+coverage/
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+
+# Local configs
+.env
+*.local
+
+# Lean / Lake
+# .lake/ holds build outputs (.olean, .ilean, .c) and fetched deps (Mathlib etc., ~7GB).
+# Recreate with `lake exe cache get && lake build`.
+# NOTE: do commit lean-toolchain, lakefile.toml and lake-manifest.json (the lockfile).
+.lake/
+# legacy Lake (pre-2024) package/build dirs
+lake-packages/
+# project-local elan installs, if anyone uses ELAN_HOME=./.elan
+.elan/
