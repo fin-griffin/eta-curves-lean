@@ -64,3 +64,6 @@ paper/**
 
 # Claude
 CLAUDE.md
+
+# Local helpers
+render.sh
