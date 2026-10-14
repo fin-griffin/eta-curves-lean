@@ -1,4 +1,5 @@
 name = "eta_curves"
+defaultTargets = ["EtaCurves"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -10,3 +11,6 @@ maxSynthPendingDepth = 3
 name = "mathlib"
 scope = "leanprover-community"
 rev = "v4.33.0"
+
+[[lean_lib]]
+name = "EtaCurves"
