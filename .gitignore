@@ -54,11 +54,10 @@ htmlcov/
 *.local
 
 # Lean / Lake
-# .lake/ holds build outputs (.olean, .ilean, .c) and fetched deps (Mathlib etc., ~7GB).
-# Recreate with `lake exe cache get && lake build`.
-# NOTE: do commit lean-toolchain, lakefile.toml and lake-manifest.json (the lockfile).
 .lake/
-# legacy Lake (pre-2024) package/build dirs
 lake-packages/
-# project-local elan installs, if anyone uses ELAN_HOME=./.elan
 .elan/
+
+# Paper
+paper/**
+!paper/.gitkeep
